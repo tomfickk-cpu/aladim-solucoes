@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://aladim-solucoes.vercel.app/sitemap.xml
 Sitemap: https://aladimsolucoes.com.br/sitemap.xml

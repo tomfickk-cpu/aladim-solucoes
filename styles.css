@@ -1987,6 +1987,18 @@ input:focus, textarea:focus {
   transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
 }
 
+.case-thumb {
+  display: block;
+  width: calc(100% + 52px);
+  margin: -26px -26px 18px;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: top;
+  border-bottom: 1px solid var(--border);
+  background: var(--navy);
+}
+
 .case-card:hover {
   transform: translateY(-6px);
   box-shadow: var(--shadow-md);
