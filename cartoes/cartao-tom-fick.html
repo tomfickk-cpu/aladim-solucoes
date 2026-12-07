@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     CARTÃO DE VISITA VIRTUAL — Aladim Soluções
+     PESSOA: Tom Fick — Diretor Desenvolvedor
+     Tema: Lâmpada Mágica (gênio realizando desejos em tecnologia)
+     Arquivo standalone (HTML único, sem CSS/JS externos).
+     Dependência opcional: Google Fonts (com fallback local).
+     ============================================================ -->
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tom Fick — Diretor Desenvolvedor | Aladim Soluções</title>
+<meta name="description" content="Cartão de visita digital de Tom Fick, Diretor Desenvolvedor na Aladim Soluções. Criação de sites e softwares." />
+
+<!-- Fontes (opcional): Poppins + Inter, mesmo padrão do site principal -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+  /* ============================================================
+     ALADIM SOLUÇÕES — Cartão de visita virtual (Tom Fick)
+     Paleta corporativa: #0f2b46 (azul escuro) · #f59e0b/#fcd34d/#b45309 (dourado) · teal
+     ============================================================ */
+  :root{
+    --navy:        #0f2b46;
+    --navy-2:      #0a1f35;
+    --navy-3:      #16395e;
+    --teal:        #2dd4bf;
+    --teal-deep:   #0d9488;
+    --gold:        #f59e0b;
+    --gold-light:  #fcd34d;
+    --gold-dark:   #b45309;
+    --cream:       #f8fafc;
+    --white:       #ffffff;
+    --muted:       rgba(248,250,252,.72);
+    --muted-dim:   rgba(248,250,252,.55);
+    --wa:          #25d366;
+    --wa-dark:     #128c7e;
+    --email:       #3b82f6;
+    --email-dark:  #1d4ed8;
+    --radius:      26px;
+  }
+
+  *{ margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+
+  html, body{ min-height:100%; }
+
+  body{
+    font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif;
+    color:var(--cream);
+    background:
+      radial-gradient(1200px 800px at 85% -10%, rgba(245,158,11,.14), transparent 55%),
+      radial-gradient(1000px 700px at -10% 20%, rgba(45,212,191,.10), transparent 55%),
+      radial-gradient(900px 900px at 50% 120%, rgba(245,158,11,.10), transparent 60%),
+      linear-gradient(160deg, var(--navy-2) 0%, var(--navy) 48%, #12355a 100%);
+    background-attachment:fixed;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    padding:clamp(12px, 3vw, 32px);
+    overflow-x:hidden;
+    position:relative;
+  }
+
+  /* ---------- Fundo: partículas douradas (gênio da lâmpada) ---------- */
+  .particles{ position:fixed; inset:0; overflow:hidden; pointer-events:none; z-index:0; }
+  .particle{
+    position:absolute; bottom:-12px; border-radius:50%;
+    background:radial-gradient(circle, var(--gold-light) 0%, rgba(245,158,11,.0) 70%);
+    opacity:0; animation:floatUp linear infinite; will-change:transform,opacity;
+  }
+  @keyframes floatUp{
+    0%   { transform:translateY(0) translateX(0) scale(.6); opacity:0; }
+    12%  { opacity:var(--p-op, .9); }
+    85%  { opacity:var(--p-op, .9); }
+    100% { transform:translateY(-110vh) translateX(var(--drift, 30px)) scale(1.1); opacity:0; }
+  }
+
+  /* Brilho de lâmpada girando ao fundo */
+  .glow-disc{
+    position:fixed; left:50%; top:38%; transform:translate(-50%,-50%);
+    width:min(560px, 90vw); height:min(560px, 90vw); border-radius:50%;
+    background:radial-gradient(circle, rgba(252,211,77,.13) 0%, rgba(245,158,11,.05) 40%, transparent 68%);
+    filter:blur(6px); pointer-events:none; z-index:0; animation:pulseGlow 6s ease-in-out infinite;
+  }
+  @keyframes pulseGlow{ 0%,100%{ transform:translate(-50%,-50%) scale(1); opacity:.85 } 50%{ transform:translate(-50%,-50%) scale(1.07); opacity:1 } }
+
+  /* ---------- Cartão (formato smartphone 9:16) ---------- */
+  .card{
+    position:relative; z-index:2;
+    width:100%; max-width:420px;
+    aspect-ratio:9/16;
+    max-height:calc(100vh - clamp(24px, 6vw, 64px));
+    border-radius:var(--radius);
+    background:linear-gradient(165deg, rgba(22,57,94,.55) 0%, rgba(15,43,70,.72) 55%, rgba(10,31,53,.85) 100%);
+    border:1px solid rgba(252,211,77,.22);
+    backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px);
+    box-shadow:
+      0 30px 70px -22px rgba(0,0,0,.75),
+      0 0 0 1px rgba(255,255,255,.03),
+      inset 0 1px 0 rgba(255,255,255,.08),
+      0 0 80px -20px rgba(245,158,11,.25);
+    padding:clamp(20px, 4.5%, 32px);
+    display:flex; flex-direction:column;
+    overflow:hidden;
+    animation:cardIn 1s cubic-bezier(.22,.9,.3,1.15) both;
+  }
+  @keyframes cardIn{
+    0%{ opacity:0; transform:translateY(34px) scale(.94); }
+    100%{ opacity:1; transform:translateY(0) scale(1); }
+  }
+
+  /* Fio de luz / destaque interno */
+  .card::before{
+    content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none;
+    background:
+      radial-gradient(420px 180px at 50% -6%, rgba(252,211,77,.16), transparent 60%),
+      radial-gradient(320px 200px at 100% 100%, rgba(45,212,191,.10), transparent 60%);
+  }
+
+  /* Lâmpada mágica decorativa (topo direito) */
+  .lamp-deco{
+    position:absolute; top:-26px; right:-14px; width:170px; height:auto;
+    opacity:.5; pointer-events:none; animation:lampFloat 5.5s ease-in-out infinite;
+    filter:drop-shadow(0 6px 14px rgba(245,158,11,.35));
+  }
+  @keyframes lampFloat{ 0%,100%{ transform:rotate(-3deg) translateY(0) } 50%{ transform:rotate(2deg) translateY(-8px) } }
+
+  /* ============ TOPO: selo da empresa ============ */
+  .brand{
+    display:inline-flex; align-items:center; gap:9px;
+    align-self:center;
+    background:rgba(15,43,70,.66);
+    border:1px solid rgba(252,211,77,.35);
+    border-radius:999px;
+    padding:8px 16px 8px 10px;
+    box-shadow:0 8px 24px -12px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08);
+    animation:fadeDown .8s .15s both;
+  }
+  .brand svg{ flex:0 0 auto; }
+  .brand span{
+    font-family:'Poppins',sans-serif; font-weight:600; font-size:13px; letter-spacing:.4px;
+    background:linear-gradient(90deg, var(--gold-light), var(--gold) 60%, var(--gold-dark));
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:var(--gold-light);
+    white-space:nowrap;
+  }
+  @keyframes fadeDown{ from{ opacity:0; transform:translateY(-14px) } to{ opacity:1; transform:none } }
+
+  /* ============ AVATAR + IDENTIDADE ============ */
+  .profile{ text-align:center; margin-top:clamp(14px, 3.2%, 24px); animation:fadeDown .8s .28s both; }
+
+  .avatar{
+    width:clamp(104px, 28vw, 128px); height:clamp(104px, 28vw, 128px);
+    margin:0 auto;
+    border-radius:50%;
+    background:
+      radial-gradient(circle at 30% 26%, #fde68a, var(--gold-light) 32%, var(--gold) 62%, var(--gold-dark) 100%);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Poppins',sans-serif; font-weight:800;
+    font-size:clamp(34px, 9.5vw, 46px); color:var(--navy-2); letter-spacing:1px;
+    position:relative;
+    box-shadow:
+      0 14px 34px -10px rgba(245,158,11,.55),
+      inset 0 -4px 8px rgba(180,83,9,.35),
+      inset 0 4px 8px rgba(255,255,255,.5);
+    transition:transform .35s ease, box-shadow .35s ease;
+  }
+  .avatar::before{  /* anel de brilho */
+    content:""; position:absolute; inset:-9px; border-radius:50%;
+    background:conic-gradient(from 0deg, rgba(252,211,77,0) 0%, rgba(252,211,77,.85) 12%, rgba(252,211,77,0) 26%, rgba(45,212,191,0) 55%, rgba(252,211,77,.5) 80%, rgba(252,211,77,0) 100%);
+    animation:spinRing 7s linear infinite; z-index:-1;
+  }
+  .avatar::after{  /* ponto de status "disponível" */
+    content:""; position:absolute; bottom:8%; right:8%;
+    width:16%; height:16%; border-radius:50%;
+    background:radial-gradient(circle at 35% 30%, #34d399, #059669);
+    border:3px solid var(--navy); box-shadow:0 0 0 3px rgba(52,211,153,.28);
+  }
+  .avatar:hover{ transform:scale(1.06); box-shadow:0 20px 44px -10px rgba(245,158,11,.75), inset 0 -4px 8px rgba(180,83,9,.35), inset 0 4px 8px rgba(255,255,255,.5); }
+  @keyframes spinRing{ to{ transform:rotate(360deg) } }
+
+  h1{
+    font-family:'Poppins',sans-serif; font-weight:800;
+    font-size:clamp(26px, 7.2vw, 34px); line-height:1.12; margin-top:18px;
+    background:linear-gradient(100deg, var(--cream) 20%, var(--gold-light) 52%, var(--gold) 100%);
+    -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:var(--cream);
+    text-shadow:0 10px 30px rgba(0,0,0,.35);
+  }
+
+  .role{
+    display:inline-flex; align-items:center; gap:7px; margin-top:9px;
+    background:linear-gradient(90deg, rgba(245,158,11,.16), rgba(45,212,191,.14));
+    border:1px solid rgba(252,211,77,.28);
+    color:var(--gold-light);
+    font-size:12.5px; font-weight:600; letter-spacing:1.6px; text-transform:uppercase;
+    padding:7px 14px; border-radius:999px;
+  }
+  .role svg{ width:13px; height:13px; }
+
+  .email{
+    display:inline-flex; align-items:center; gap:8px; margin-top:14px;
+    color:var(--muted); font-size:13.5px; text-decoration:none; transition:color .25s;
+    word-break:break-all;
+  }
+  .email svg{ width:15px; height:15px; color:var(--teal); flex:0 0 auto; }
+  .email:hover{ color:var(--gold-light); }
+
+  /* ============ DIVISOR DOURADO ============ */
+  .divider{
+    display:flex; align-items:center; gap:10px; margin:clamp(12px, 3%, 20px) 0;
+    color:rgba(252,211,77,.55); font-size:12px;
+  }
+  .divider::before, .divider::after{ content:""; flex:1; height:1px;
+    background:linear-gradient(90deg, transparent, rgba(252,211,77,.35), transparent); }
+  .divider svg{ width:16px; height:16px; flex:0 0 auto; }
+
+  /* ============ AÇÕES ============ */
+  .actions{ display:flex; flex-direction:column; gap:12px; animation:fadeDown .8s .45s both; }
+  .btn{
+    display:flex; align-items:center; justify-content:center; gap:11px;
+    font-family:'Poppins',sans-serif; font-weight:600; font-size:15px; letter-spacing:.3px;
+    color:var(--white); text-decoration:none;
+    padding:clamp(14px, 4%, 16px); border-radius:16px; border:none; cursor:pointer;
+    transition:transform .25s ease, box-shadow .25s ease, filter .25s ease;
+    position:relative; overflow:hidden;
+  }
+  .btn svg{ width:20px; height:20px; flex:0 0 auto; }
+  .btn::after{ /* brilho que passa no hover */
+    content:""; position:absolute; top:0; left:-80%; width:60%; height:100%;
+    background:linear-gradient(100deg, transparent, rgba(255,255,255,.35), transparent);
+    transform:skewX(-20deg); transition:left .55s ease;
+  }
+  .btn:hover{ transform:translateY(-2px); }
+  .btn:hover::after{ left:130%; }
+  .btn:active{ transform:translateY(0) scale(.98); }
+
+  .btn-wa{
+    background:linear-gradient(135deg, var(--wa), var(--wa-dark));
+    box-shadow:0 12px 26px -10px rgba(37,211,102,.55), inset 0 1px 0 rgba(255,255,255,.25);
+  }
+  .btn-wa:hover{ box-shadow:0 16px 34px -10px rgba(37,211,102,.75), inset 0 1px 0 rgba(255,255,255,.25); filter:brightness(1.05); }
+
+  .btn-email{
+    background:linear-gradient(135deg, var(--email), var(--email-dark));
+    box-shadow:0 12px 26px -10px rgba(59,130,246,.5), inset 0 1px 0 rgba(255,255,255,.25);
+  }
+  .btn-email:hover{ box-shadow:0 16px 34px -10px rgba(59,130,246,.7), inset 0 1px 0 rgba(255,255,255,.25); filter:brightness(1.05); }
+
+  .btn-save{
+    background:linear-gradient(135deg, var(--gold-light), var(--gold) 55%, var(--gold-dark));
+    color:var(--navy-2);
+    box-shadow:0 12px 26px -10px rgba(245,158,11,.55), inset 0 1px 0 rgba(255,255,255,.5);
+  }
+  .btn-save:hover{ box-shadow:0 16px 34px -10px rgba(245,158,11,.75), inset 0 1px 0 rgba(255,255,255,.5); filter:brightness(1.05); }
+
+  /* ============ RODAPÉ ============ */
+  .foot{
+    margin-top:auto; text-align:center; animation:fadeUp .8s .6s both;
+  }
+  .foot .tag{
+    font-family:'Poppins',sans-serif; font-weight:500; font-size:12.5px; letter-spacing:1.2px;
+    color:rgba(252,211,77,.8);
+  }
+  .foot .sub{ margin-top:4px; font-size:11px; color:var(--muted-dim); }
+  .foot .sep{ width:46px; height:2px; margin:10px auto 0; border-radius:2px;
+    background:linear-gradient(90deg, transparent, var(--gold), transparent); }
+  @keyframes fadeUp{ from{ opacity:0; transform:translateY(12px) } to{ opacity:1; transform:none } }
+
+  /* ---------- Responsivo ---------- */
+  @media (max-width:420px){
+    .card{ aspect-ratio:auto; min-height:calc(100vh - clamp(24px, 6vw, 64px)); }
+    .btn{ font-size:14px; padding:14px; }
+  }
+  @media (prefers-reduced-motion: reduce){
+    *, *::before, *::after{ animation-duration:.001s !important; transition-duration:.001s !important; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- Partículas douradas (geradas por CSS, estilo "poeira de gênio") -->
+  <div class="glow-disc" aria-hidden="true"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+
+  <main class="card" role="main">
+
+    <!-- Lampada magica decorativa -->
+    <img class="lamp-deco" src="../assets/lampada.png" alt="" aria-hidden="true" />
+
+    <!-- Selo da empresa -->
+    <div class="brand">
+      <svg viewBox="0 0 64 64" width="20" height="20" aria-hidden="true">
+        <defs>
+          <linearGradient id="lampMini" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#fcd34d"/><stop offset=".55" stop-color="#f59e0b"/><stop offset="1" stop-color="#b45309"/>
+          </linearGradient>
+        </defs>
+        <path d="M32 25.5C21.5 25.5 16 31 16 38C16 46.5 22.5 51.5 32 51.5C41.5 51.5 48 46.5 48 38C48 31 42.5 25.5 32 25.5Z" fill="url(#lampMini)"/>
+        <path d="M27.5 25.5L26 13C26 10.8 28.3 9.5 32 9.5C35.7 9.5 38 10.8 38 13L36.5 25.5" fill="url(#lampMini)"/>
+        <path d="M32 7C29.6 4.4 29.6 3.2 31.6 1.2C34 3 34.8 5.2 32 7Z" fill="#fcd34d"/>
+        <path d="M16 36C10.5 37 5.5 34 5 26.5C4.5 20 8 16.5 11.5 18.5C11.5 22.5 13 26.5 16.5 30.5" stroke="#f59e0b" stroke-width="4" stroke-linecap="round"/>
+      </svg>
+      <span>Aladim Soluções</span>
+    </div>
+
+    <!-- Perfil -->
+    <div class="profile">
+      <div class="avatar" role="img" aria-label="Avatar de Tom Fick">TF</div>
+      <h1>Tom Fick</h1>
+      <span class="role">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2 L13.6 10.4 L22 12 L13.6 13.6 L12 22 L10.4 13.6 L2 12 L10.4 10.4 Z"/></svg>
+        Diretor Desenvolvedor
+      </span>
+      <a class="email" href="mailto:aladimsolucoes@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/>
+        </svg>
+        aladimsolucoes@gmail.com
+      </a>
+    </div>
+
+    <!-- Divisor dourado -->
+    <div class="divider" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 L13.6 10.4 L22 12 L13.6 13.6 L12 22 L10.4 13.6 L2 12 L10.4 10.4 Z"/></svg>
+    </div>
+
+    <!-- Ações -->
+    <div class="actions">
+      <a class="btn btn-wa" href="https://wa.me/5527988971866" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+        </svg>
+        WhatsApp
+      </a>
+      <a class="btn btn-email" href="mailto:aladimsolucoes@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/>
+        </svg>
+        E-mail
+      </a>
+      <button class="btn btn-save" id="btn-save" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
+        </svg>
+        <span id="save-label">Salvar contato</span>
+      </button>
+    </div>
+
+    <!-- Rodapé -->
+    <footer class="foot">
+      <p class="tag">✦ Seus desejos, realizados em software ✦</p>
+      <p class="sub">Criação de sites · Softwares sob medida · Atendimento humano</p>
+      <div class="sep" aria-hidden="true"></div>
+    </footer>
+  </main>
+
+<script>
+  /* ============================================================
+     Partículas douradas — gera "poeira de gênio" flutuante
+     ============================================================ */
+  (function particles(){
+    var wrap = document.getElementById('particles');
+    if(!wrap) return;
+    var count = window.innerWidth < 480 ? 18 : 26;
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < count; i++) {
+      var p = document.createElement('span');
+      p.className = 'particle';
+      var size = (Math.random() * 5 + 2).toFixed(1);
+      var left = Math.random() * 100;
+      var dur = (Math.random() * 11 + 9).toFixed(1);
+      var delay = (Math.random() * 12).toFixed(1);
+      var op = (Math.random() * .5 + .35).toFixed(2);
+      var drift = (Math.random() * 120 - 60).toFixed(0);
+      p.style.cssText = 'left:' + left + '%;width:' + size + 'px;height:' + size + 'px;' +
+        'animation-duration:' + dur + 's;animation-delay:-' + delay + 's;--drift:' + drift + 'px;--p-op:' + op + ';';
+      frag.appendChild(p);
+    }
+    wrap.appendChild(frag);
+  })();
+
+  /* ============================================================
+     Salvar contato (.vcf / vCard 3.0)
+     ============================================================ */
+  (function saveContact(){
+    var btn = document.getElementById('btn-save');
+    if(!btn) return;
+    var label = document.getElementById('save-label');
+
+    var vcard = [
+      'BEGIN:VCARD',
+      'VERSION:3.0',
+      'N:Fick;Tom;;;',
+      'FN:Tom Fick',
+      'ORG:Aladim Solu\u00e7\u00f5es',
+      'TITLE:Diretor Desenvolvedor',
+      'TEL;TYPE=CELL:+5527988971866',
+      'EMAIL:aladimsolucoes@gmail.com',
+      'NOTE:Cart\u00e3o de visita digital - Aladim Solu\u00e7\u00f5es',
+      'END:VCARD'
+    ].join('\r\n');
+
+    btn.addEventListener('click', function(){
+      var blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement('a');
+      a.href = url;
+      a.download = 'Tom-Fick-Aladim-Solucoes.vcf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 1500);
+
+      var original = label.textContent;
+      label.textContent = 'Contato salvo!';
+      btn.style.filter = 'brightness(1.15)';
+      setTimeout(function(){
+        label.textContent = original;
+        btn.style.filter = '';
+      }, 2000);
+    });
+  })();
+</script>
+</body>
+</html>

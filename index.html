@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ============================================================
+       ALADIM SOLUÇÕES — Site Institucional (temática Lâmpada Mágica)
+       Metáfora: como o gênio da lâmpada realiza desejos,
+       a Aladim Soluções realiza os projetos/sonhos dos clientes.
+       Base corporativa vibrante + acentos dourados da lâmpada
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aladim Soluções — Software e Sites com Atendimento Humano</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Aladim Soluções: criação de sites modernos, softwares personalizados, IA e automação, upgrades e manutenção — como o gênio da lâmpada, realizamos seus desejos em tecnologia, com atendimento próximo e humano." />
+  <meta name="keywords" content="desenvolvimento de software, criação de sites, sistemas personalizados, automação com IA, chatbot whatsapp, integrações, manutenção de software, atendimento personalizado" />
+  <meta name="author" content="Aladim Soluções" />
+  <meta name="theme-color" content="#0f2b46" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://aladimsolucoes.com.br/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Aladim Soluções — Seus desejos, realizados em software" />
+  <meta property="og:description" content="Transformamos suas ideias em software. Atendimento que entende você." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aladimsolucoes.com.br/" />
+  <meta property="og:image" content="https://aladimsolucoes.com.br/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Aladim Soluções" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Aladim Soluções — Seus desejos, realizados em software" />
+  <meta name="twitter:description" content="Sites modernos, software sob medida e IA que trabalha por você — com atendimento humano." />
+  <meta name="twitter:image" content="https://aladimsolucoes.com.br/assets/og-image.png" />
+
+  <!-- Dados estruturados (Google) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Aladim Soluções",
+    "description": "Criação de sites modernos, softwares personalizados, IA e automação, upgrades e manutenção — com atendimento próximo e humano.",
+    "url": "https://aladimsolucoes.com.br/",
+    "email": "aladimsolucoes@gmail.com",
+    "telephone": "+55-27-98897-1866",
+    "areaServed": "BR",
+    "openingHours": "Mo-Fr 08:00-18:00",
+    "founder": { "@type": "Person", "name": "Tom Fick" },
+    "sameAs": ["https://github.com/tomfickk-cpu"]
+  }
+  </script>
+
+  <!-- Favicon: Lâmpada mágica (SVG inline) -->
+  <link rel="icon" type="image/png" href="favicon/favicon.png" />
+
+  <!-- Fontes: Poppins + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Folha de estilos -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       DEFS GLOBAIS — gradientes da lâmpada mágica
+       (definidos uma única vez e reutilizados em todo o SVG)
+       ============================================================ -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="lampBodyGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#fcd34d" />
+        <stop offset="0.55" stop-color="#f59e0b" />
+        <stop offset="1" stop-color="#b45309" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- ============================================================
+       HEADER / NAVEGAÇÃO
+       ============================================================ -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <!-- Logo com LÂMPADA MÁGICA -->
+      <a href="#inicio" class="logo" aria-label="Aladim Soluções — voltar ao início">
+        <span class="logo-mark" aria-hidden="true">
+          <!-- Lâmpada mágica do Aladim -->
+          <img src="assets/lampada-icon.png" alt="" width="34" height="34" />
+        </span>
+        <span class="logo-text">Aladim<span class="logo-accent">Soluções</span></span>
+      </a>
+
+      <!-- Botão hamburguer (mobile) -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+      </button>
+
+      <!-- Links do menu -->
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#inicio" class="nav-link active">Início</a></li>
+        <li><a href="#servicos" class="nav-link">Serviços</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#diferencial" class="nav-link">Diferencial</a></li>
+        <li><a href="#tecnologia" class="nav-link">Tecnologia</a></li>
+        <li><a href="#depoimentos" class="nav-link">Depoimentos</a></li>
+        <li><a href="#contato" class="nav-link btn nav-cta">Fale Conosco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         SEÇÃO 1 — HERO
+         Sparkles douradas + lâmpada flutuante + typing effect
+         ============================================================ -->
+    <section class="hero" id="inicio">
+      <!-- Blobs decorativos -->
+      <div class="hero-blob blob-1" aria-hidden="true"></div>
+      <div class="hero-blob blob-2" aria-hidden="true"></div>
+      <div class="hero-blob blob-3" aria-hidden="true"></div>
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+
+      <!-- Sparkles douradas (brilhos do gênio) -->
+      <span class="sparkle s1" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/></svg>
+      </span>
+      <span class="sparkle s2" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/></svg>
+      </span>
+      <span class="sparkle s3" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/></svg>
+      </span>
+      <span class="sparkle s4" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/></svg>
+      </span>
+      <span class="sparkle s5" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/></svg>
+      </span>
+
+      <div class="container hero-grid">
+        <!-- Coluna de texto -->
+        <div class="hero-content reveal">
+          <span class="hero-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/>
+            </svg>
+            Seus desejos, realizados em software
+          </span>
+
+          <h1 class="hero-title">
+            <span class="hero-static">Transformamos suas ideias em</span>
+            <span class="typing-line">
+              <span class="typing-text" id="typing-text" aria-label="software incrível">software incrível</span>
+              <span class="typing-caret" aria-hidden="true">|</span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Como o gênio da lâmpada, realizamos seus desejos em tecnologia. Criamos sites e
+            sistemas que resolvem problemas de verdade — com gente de verdade do outro lado
+            do atendimento.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contato" class="btn btn-primary">
+              Fale Conosco
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#servicos" class="btn btn-ghost-light">Conheça Nossos Serviços</a>
+          </div>
+
+          <!-- Selo de confiança -->
+          <div class="hero-trust">
+            <div class="avatars" aria-hidden="true">
+              <img class="avatar-img" src="https://randomuser.me/api/portraits/women/44.jpg" alt="" loading="lazy" />
+              <img class="avatar-img" src="assets/tom-fick.jpg" alt="" loading="lazy" />
+              <img class="avatar-img" src="https://randomuser.me/api/portraits/women/68.jpg" alt="" loading="lazy" />
+              <span class="avatar-more">+</span>
+            </div>
+            <p>Confiança de <strong>+85 clientes</strong> em todo o Brasil</p>
+          </div>
+        </div>
+
+        <!-- Coluna visual: imagem real + lâmpada flutuante -->
+        <div class="hero-visual reveal">
+          <!-- Lâmpada mágica decorativa flutuante -->
+          <div class="hero-lamp" aria-hidden="true">
+            <img src="assets/lampada.png" alt="" />
+          </div>
+
+          <div class="hero-image-frame">
+            <img
+              src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1200&auto=format&fit=crop"
+              alt="Tela de computador exibindo código de programação"
+              width="640" height="480" />
+            <div class="frame-shine" aria-hidden="true"></div>
+          </div>
+
+          <!-- Cartões flutuantes -->
+          <div class="float-card float-card-1" aria-hidden="true">
+            <span class="float-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <path d="m9 11 3 3L22 4"/>
+              </svg>
+            </span>
+            <span>
+              <strong>Projeto entregue</strong>
+              <small>no prazo e com suporte</small>
+            </span>
+          </div>
+
+          <div class="float-card float-card-2" aria-hidden="true">
+            <span class="float-icon lamp-icon">
+              <img src="assets/lampada-icon.png" alt="" width="24" height="24" />
+            </span>
+            <span>
+              <strong>+98% satisfação</strong>
+              <small>clientes que recomendam</small>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Onda inferior -->
+      <svg class="hero-wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,64 C360,120 720,0 1080,40 C1260,64 1380,72 1440,64 L1440,120 L0,120 Z" fill="#f8fafc"></path>
+      </svg>
+    </section>
+
+    <!-- ============================================================
+         TICKER — palavras-chave rolantes (toque criativo)
+         ============================================================ -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Seus Desejos Realizados</span><i>✦</i>
+        <span>Sites Modernos</span><i>✦</i>
+        <span>Softwares Sob Medida</span><i>✦</i>
+        <span>Upgrades &amp; Manutenção</span><i>✦</i>
+        <span>Atendimento Humano</span><i>✦</i>
+        <span>Soluções Tecnológicas</span><i>✦</i>
+        <span>Suporte Próximo</span><i>✦</i>
+        <!-- duplicado para loop infinito -->
+        <span>Seus Desejos Realizados</span><i>✦</i>
+        <span>Sites Modernos</span><i>✦</i>
+        <span>Softwares Sob Medida</span><i>✦</i>
+        <span>Upgrades &amp; Manutenção</span><i>✦</i>
+        <span>Atendimento Humano</span><i>✦</i>
+        <span>Soluções Tecnológicas</span><i>✦</i>
+        <span>Suporte Próximo</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         NÚMEROS — indicadores de confiança (contadores animados)
+         ============================================================ -->
+    <section class="stats" aria-label="Nossos números">
+      <div class="container stats-grid">
+        <div class="stat reveal">
+          <span class="stat-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2Z"/></svg>
+          </span>
+          <span class="stat-number" data-count="120" data-suffix="+">0+</span>
+          <span class="stat-label">Desejos realizados</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <span class="stat-number" data-count="85" data-suffix="+">0+</span>
+          <span class="stat-label">Clientes atendidos</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"/></svg>
+          </span>
+          <span class="stat-number" data-count="98" data-suffix="%">0%</span>
+          <span class="stat-label">Clientes satisfeitos</span>
+        </div>
+        <div class="stat reveal">
+          <span class="stat-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </span>
+          <span class="stat-number" data-count="10" data-suffix="+">0+</span>
+          <span class="stat-label">Anos de experiência</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 2 — SERVIÇOS
+         ============================================================ -->
+    <section class="section services" id="servicos">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">✦ Nossos serviços</span>
+          <h2 class="section-title">Tudo o que sua empresa precisa, <span class="gradient-text">em um só lugar</span></h2>
+          <p class="section-subtitle">
+            Cada pedido é um desejo para a nossa lâmpada. Do site institucional ao software
+            mais complexo, cuidamos de cada etapa com atenção e dedicação.
+          </p>
+        </header>
+
+        <div class="services-grid">
+          <!-- Card 1: Sites -->
+          <article class="card service-card reveal">
+            <div class="card-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?q=80&w=800&auto=format&fit=crop" alt="" loading="lazy" />
+              <div class="card-media-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-badge">01</span>
+              <h3 class="card-title">Criação de Sites Modernos</h3>
+              <p class="card-text">
+                Sites rápidos, bonitos e fáceis de usar. Uma presença digital que transmite
+                confiança e aproxima os clientes do seu negócio.
+              </p>
+              <ul class="card-list">
+                <li>Design responsivo</li>
+                <li>Alta performance</li>
+                <li>Otimizado para Google</li>
+              </ul>
+              <a href="#contato" class="card-link">Quero um site
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Softwares -->
+          <article class="card service-card reveal">
+            <div class="card-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=800&auto=format&fit=crop" alt="" loading="lazy" />
+              <div class="card-media-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-badge">02</span>
+              <h3 class="card-title">Softwares Personalizados</h3>
+              <p class="card-text">
+                Sistemas feitos sob medida para a sua operação. Automatize tarefas, organize
+                processos e ganhe tempo no dia a dia.
+              </p>
+              <ul class="card-list">
+                <li>Sistemas sob medida</li>
+                <li>Automação de processos</li>
+                <li>Integrações</li>
+              </ul>
+              <a href="#contato" class="card-link">Quero um software
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3: Upgrades -->
+          <article class="card service-card reveal">
+            <div class="card-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?q=80&w=800&auto=format&fit=crop" alt="" loading="lazy" />
+              <div class="card-media-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 12a9 9 0 1 0 9-9"/><path d="M3 4v5h5"/><path d="M12 7v5l3 3"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-badge">03</span>
+              <h3 class="card-title">Upgrades &amp; Manutenção</h3>
+              <p class="card-text">
+                Modernizamos o software que você já usa, corrigimos falhas e garantimos
+                segurança, agilidade e atualização constante.
+              </p>
+              <ul class="card-list">
+                <li>Modernização de sistemas</li>
+                <li>Correção de falhas</li>
+                <li>Segurança contínua</li>
+              </ul>
+              <a href="#contato" class="card-link">Quero um upgrade
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4: Atendimento (destaque) -->
+          <article class="card service-card highlight reveal">
+            <span class="highlight-badge" aria-hidden="true">★ Diferencial</span>
+            <div class="card-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=80&w=800&auto=format&fit=crop" alt="" loading="lazy" />
+              <div class="card-media-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-badge">★</span>
+              <h3 class="card-title">Atendimento Personalizado</h3>
+              <p class="card-text">
+                Fale com gente de verdade. Atenção individual, comunicação clara e soluções
+                que realmente se encaixam na sua realidade.
+              </p>
+              <ul class="card-list">
+                <li>Suporte direto e humano</li>
+                <li>Atenção individual</li>
+                <li>Sem robôs, sem burocracia</li>
+              </ul>
+              <a href="#contato" class="card-link">Quero atenção especial
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 5: IA & Automação -->
+          <article class="card service-card reveal">
+            <div class="card-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=800&auto=format&fit=crop" alt="" loading="lazy" />
+              <div class="card-media-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-badge">05</span>
+              <h3 class="card-title">IA &amp; Automação</h3>
+              <p class="card-text">
+                Agentes de inteligência artificial que trabalham por você: rotinas automáticas,
+                decisões assistidas e operação 24/7 sem custo de equipe extra.
+              </p>
+              <ul class="card-list">
+                <li>Agentes de IA sob medida</li>
+                <li>Automação de rotinas 24/7</li>
+                <li>Redução real de custos</li>
+              </ul>
+              <a href="#contato" class="card-link">Quero automatizar
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 6: Chatbots & Integrações -->
+          <article class="card service-card reveal">
+            <div class="card-media" aria-hidden="true">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=800&auto=format&fit=crop" alt="" loading="lazy" />
+              <div class="card-media-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/><path d="M8 9h8M8 13h5"/>
+                </svg>
+              </div>
+            </div>
+            <div class="card-body">
+              <span class="card-badge">06</span>
+              <h3 class="card-title">Chatbots &amp; Integrações</h3>
+              <p class="card-text">
+                Chatbots que atendem e vendem sozinhos — inclusive no WhatsApp — e integrações
+                que conectam seus sistemas, pagamentos e dashboards.
+              </p>
+              <ul class="card-list">
+                <li>Chatbot de WhatsApp</li>
+                <li>APIs e integrações</li>
+                <li>Dashboards em tempo real</li>
+              </ul>
+              <a href="#contato" class="card-link">Quero integrar
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 3 — SOBRE
+         Foto real de equipe + metáfora do gênio + valores
+         ============================================================ -->
+    <section class="section about" id="sobre">
+      <div class="about-blob" aria-hidden="true"></div>
+      <span class="sparkle s1" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/></svg>
+      </span>
+
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">✦ Sobre nós</span>
+          <h2 class="section-title">Uma empresa de tecnologia <span class="gradient-text">com coração</span></h2>
+        </header>
+
+        <div class="about-grid">
+          <!-- Coluna de imagem real -->
+          <div class="about-visual reveal">
+            <div class="about-visual-inner">
+              <div class="about-image-frame">
+                <img
+                  src="assets/tom-fick.jpg"
+                  alt="Tom Fick — Diretor da Aladim Soluções"
+                  loading="lazy" />
+              </div>
+              <!-- Painel de habilidades — estilo GTA, ao lado da foto -->
+              <div class="gta-stats" aria-label="Habilidades de Tom Fick">
+                <span class="gta-title">TOM FICK — SKILLS</span>
+                <div class="gta-row"><span>IA &amp; ORQUESTRAÇÃO</span><div class="gta-bar"><i style="--w:98%"></i></div><b>98</b></div>
+                <div class="gta-row"><span>BACKEND</span><div class="gta-bar"><i style="--w:92%"></i></div><b>92</b></div>
+                <div class="gta-row"><span>PRODUTO &amp; NEGÓCIO</span><div class="gta-bar"><i style="--w:90%"></i></div><b>90</b></div>
+                <div class="gta-row"><span>DEVOPS &amp; INFRA</span><div class="gta-bar"><i style="--w:88%"></i></div><b>88</b></div>
+                <div class="gta-row"><span>FULL-STACK</span><div class="gta-bar"><i style="--w:85%"></i></div><b>85</b></div>
+                <div class="gta-row"><span>VISÃO COMPUTACIONAL</span><div class="gta-bar"><i style="--w:80%"></i></div><b>80</b></div>
+              </div>
+            </div>
+            <!-- Selo de experiência -->
+            <div class="exp-badge" aria-hidden="true">
+              <span class="exp-number">10+</span>
+              <span class="exp-label">anos transformando desejos em realidade</span>
+            </div>
+          </div>
+
+          <!-- Coluna de texto -->
+          <div class="about-text">
+            <p>
+              A <strong>Aladim Soluções</strong> nasceu para transformar ideias em software de verdade.
+              Somos uma equipe apaixonada por tecnologia que acredita em um jeito diferente
+              de fazer as coisas: com <strong>proximidade</strong>, <strong>escuta ativa</strong> e respeito
+              pelo cliente.
+            </p>
+            <p>
+              Aqui você não é um ticket. Você é uma pessoa com um desafio, e o nosso trabalho
+              é entender esse desafio a fundo para construir a melhor solução — seja um site,
+              um sistema ou uma melhoria no que já existe.
+            </p>
+
+            <!-- Citação temática: metáfora do gênio -->
+            <div class="genie-quote reveal">
+              <img class="genie-lamp" src="assets/lampada.png" alt="" aria-hidden="true" />
+              <p>
+                Como o gênio da lâmpada, <strong>realizamos seus desejos em tecnologia</strong>.
+                Cada projeto é um pedido que levamos a sério — com dedicação até o resultado final.
+              </p>
+            </div>
+
+            <!-- Valores -->
+            <div class="values">
+              <div class="value-item reveal">
+                <span class="value-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"/></svg>
+                </span>
+                <div>
+                  <h4>Compromisso</h4>
+                  <p>Entregamos o que prometemos, no prazo e com qualidade.</p>
+                </div>
+              </div>
+              <div class="value-item reveal">
+                <span class="value-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+                </span>
+                <div>
+                  <h4>Confiança</h4>
+                  <p>Transparência total em cada etapa do seu projeto.</p>
+                </div>
+              </div>
+              <div class="value-item reveal">
+                <span class="value-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <div>
+                  <h4>Proximidade</h4>
+                  <p>Estamos perto, ouvimos de verdade e falamos a sua língua.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 4 — DIFERENCIAL (fundo escuro vibrante + lâmpada)
+         ============================================================ -->
+    <section class="section differential" id="diferencial">
+      <div class="diff-blob blob-1" aria-hidden="true"></div>
+      <div class="diff-blob blob-2" aria-hidden="true"></div>
+
+      <span class="sparkle s2" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/></svg>
+      </span>
+      <span class="sparkle s4" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/></svg>
+      </span>
+
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow dark">✦ Nosso diferencial</span>
+          <h2 class="section-title dark-title">Por que tantas empresas <span class="gradient-text-light">escolhem a Aladim</span></h2>
+          <p class="section-subtitle dark-subtitle">
+            Não somos uma empresa que faz volume. Somos uma empresa que faz diferença.
+          </p>
+        </header>
+
+        <div class="differential-grid">
+          <div class="differential-card reveal">
+            <span class="diff-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
+            </span>
+            <h3>Fale com gente de verdade</h3>
+            <p>
+              Atendimento humano, direto e sem robôs. Você conversa com quem entende
+              do assunto — e do seu projeto.
+            </p>
+          </div>
+
+          <div class="differential-card reveal">
+            <span class="diff-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+            <h3>Suporte próximo e humano</h3>
+            <p>
+              Mesmo depois da entrega, continuamos por perto. Dúvidas, ajustes e melhorias
+              sempre com alguém de verdade para atender.
+            </p>
+          </div>
+
+          <!-- Card com LÂMPADA MÁGICA (metáfora do gênio) -->
+          <div class="differential-card reveal">
+            <span class="diff-icon lamp" aria-hidden="true">
+              <img src="assets/lampada-icon.png" alt="" width="44" height="44" />
+            </span>
+            <h3>Realizamos seus desejos digitais</h3>
+            <p>
+              Assim como o gênio da lâmpada atende a cada pedido, criamos soluções sob medida
+              para o SEU negócio — sem respostas genéricas.
+            </p>
+          </div>
+        </div>
+
+        <!-- Faixa CTA vibrante -->
+        <div class="differential-banner reveal">
+          <div class="banner-glow" aria-hidden="true"></div>
+          <div class="banner-content">
+            <h3>Vamos conversar sobre o seu projeto?</h3>
+            <p>Conte sua ideia e receba uma solução pensada especialmente para você.</p>
+          </div>
+          <a href="#contato" class="btn btn-vibrant">
+            Iniciar conversa
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 4.5 — NOSSA TECNOLOGIA (Orchestrator)
+         ============================================================ -->
+    <section class="section tech" id="tecnologia">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">✦ Nossa tecnologia</span>
+          <h2 class="section-title">O cérebro que executa <span class="gradient-text">o trabalho</span></h2>
+          <p class="section-subtitle">A Aladim roda sobre o <strong>Orchestrator</strong> — nossa plataforma própria de orquestração multiagente. Não é promessa: é o motor real por trás de cada entrega.</p>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <img
+              class="cerebro-float"
+              src="assets/cerebro.png"
+              alt="Orchestrator — plataforma de orquestração multiagente: o cérebro que executa o trabalho da empresa"
+              loading="lazy" />
+          </div>
+
+          <div class="about-text">
+            <p>
+              Enquanto outras empresas contratam equipes inteiras, a Aladim opera com um
+              <strong>sistema de orquestração próprio</strong>: 928 agentes de IA especializados,
+              coordenados por DAG waves, com fila durável, ledger auditável e
+              <strong>1.349 testes automatizados</strong> garantindo cada entrega.
+            </p>
+            <p>
+              Isso significa para você: <strong>mais velocidade</strong>, <strong>mais qualidade</strong>
+              e <strong>custo muito menor</strong> — o trabalho de uma squad inteira, com o atendimento
+              próximo e humano que só a Aladim tem.
+            </p>
+
+            <div class="tech-stats reveal">
+              <div class="tech-stat"><strong>928</strong><span>agents de orquestração</span></div>
+              <div class="tech-stat"><strong>1.349</strong><span>testes automatizados</span></div>
+              <div class="tech-stat"><strong>24/7</strong><span>operação contínua</span></div>
+              <div class="tech-stat"><strong>67x</strong><span>de economia medida</span></div>
+            </div>
+
+            <a class="btn btn-primary" href="https://github.com/tomfickk-cpu/orchestrator" target="_blank" rel="noopener">
+              Ver no GitHub
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Stack: o que usamos para construir -->
+        <div class="tech-chips reveal" aria-label="Tecnologias e capacidades">
+          <span class="tech-chip">IA Generativa</span>
+          <span class="tech-chip">Orquestração Multiagente</span>
+          <span class="tech-chip">Chatbots WhatsApp</span>
+          <span class="tech-chip">Integrações de API</span>
+          <span class="tech-chip">Automação de Processos</span>
+          <span class="tech-chip">Dashboards &amp; BI</span>
+          <span class="tech-chip">Sistemas Web</span>
+          <span class="tech-chip">E-commerce</span>
+          <span class="tech-chip">Cloud &amp; DevOps</span>
+          <span class="tech-chip">Visão Computacional</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 4.6 — O QUE JÁ CONSTRUÍMOS (cases reais)
+         ============================================================ -->
+    <section class="section cases" id="cases">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">✦ Construído por nós</span>
+          <h2 class="section-title">Sistemas reais, <span class="gradient-text">em produção</span></h2>
+          <p class="section-subtitle">Não são maquetes: são produtos que projetamos, construímos e mantemos no dia a dia.</p>
+        </header>
+
+        <div class="cases-grid">
+          <article class="case-card reveal">
+            <div class="case-head">
+              <h3>Orchestrator</h3>
+              <span class="case-tag tag-ia">IA</span>
+            </div>
+            <p>Plataforma de orquestração multiagente: 928 agents de IA, 1.349 testes, DAG waves, fila durável e ledger auditável.</p>
+            <a class="case-link" href="https://github.com/tomfickk-cpu/orchestrator" target="_blank" rel="noopener">github.com/tomfickk-cpu/orchestrator</a>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-head">
+              <h3>ContaCerta IA</h3>
+              <span class="case-tag tag-ia">IA</span>
+            </div>
+            <p>Contabilidade inteligente com IA: automação de lançamentos, conciliação e análise fiscal sem trabalho manual.</p>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-head">
+              <h3>NeoERP</h3>
+              <span class="case-tag tag-saas">SaaS</span>
+            </div>
+            <p>ERP sob medida para operações reais: estoque, vendas e financeiro integrados num único sistema.</p>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-head">
+              <h3>KDS</h3>
+              <span class="case-tag tag-rt">Tempo real</span>
+            </div>
+            <p>Sistema de comandas e telas de cozinha em tempo real para restaurantes — do pedido ao preparo sem papel.</p>
+          </article>
+
+          <article class="case-card reveal">
+            <div class="case-head">
+              <h3>MeuPack</h3>
+              <span class="case-tag tag-ia">IA</span>
+            </div>
+            <p>Distribuição de agentes de IA prontos para empresas, com licenciamento próprio e canal de atualizações.</p>
+            <a class="case-link" href="https://meupack.dev" target="_blank" rel="noopener">meupack.dev</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 5 — DEPOIMENTOS (avatares reais)
+         ============================================================ -->
+    <section class="section testimonials" id="depoimentos">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">✦ Depoimentos</span>
+          <h2 class="section-title">Quem confia, <span class="gradient-text">recomenda</span></h2>
+          <p class="section-subtitle">O que dizem os clientes que já viram um desejo virar realidade com a gente.</p>
+        </header>
+
+        <div class="testimonials-grid">
+          <!-- Depoimento 1 -->
+          <article class="testimonial-card reveal">
+            <span class="quote-mark" aria-hidden="true">"</span>
+            <div class="testimonial-stars" aria-label="Avaliação: 5 de 5 estrelas">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote>
+              "A Aladim desenvolveu o sistema da nossa clínica do zero. Foram pacientes,
+              explicaram tudo com calma e o suporte continua até hoje. Recomendamos de olhos fechados."
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="avatar-initials" aria-hidden="true">CF</span>
+              <div>
+                <strong>Clínica de Fisioterapia</strong>
+                <span>Sistema sob medida — São Paulo/SP</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Depoimento 2 -->
+          <article class="testimonial-card reveal">
+            <span class="quote-mark" aria-hidden="true">"</span>
+            <div class="testimonial-stars" aria-label="Avaliação: 5 de 5 estrelas">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote>
+              "Precisávamos modernizar nosso site e organizar o estoque. Em poucas semanas,
+              tudo pronto e funcionando. Atendimento humano do início ao fim, foi ótimo."
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="avatar-initials" aria-hidden="true">DA</span>
+              <div>
+                <strong>Distribuidora de Alimentos</strong>
+                <span>Site + controle de estoque (NeoERP) — MG</span>
+              </div>
+            </footer>
+          </article>
+
+          <!-- Depoimento 3 -->
+          <article class="testimonial-card reveal">
+            <span class="quote-mark" aria-hidden="true">"</span>
+            <div class="testimonial-stars" aria-label="Avaliação: 5 de 5 estrelas">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote>
+              "As comandas de papel viraram telas de cozinha em tempo real. O salão e a cozinha
+              passaram a falar a mesma língua — e o atendimento da Aladim foi impecável."
+            </blockquote>
+            <footer class="testimonial-author">
+              <span class="avatar-initials" aria-hidden="true">RT</span>
+              <div>
+                <strong>Restaurante</strong>
+                <span>Comandas e cozinha em tempo real (KDS) — ES</span>
+              </div>
+            </footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 5.5 — COMO FUNCIONA (processo em 4 passos)
+         ============================================================ -->
+    <section class="section process" id="processo">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">✦ Como funciona</span>
+          <h2 class="section-title">Do pedido à entrega, <span class="gradient-text">sem mistério</span></h2>
+          <p class="section-subtitle">Processo claro do início ao fim — você sabe o que está acontecendo em cada etapa.</p>
+        </header>
+
+        <div class="steps-grid">
+          <div class="step reveal">
+            <span class="step-number" aria-hidden="true">1</span>
+            <h3>Conversa</h3>
+            <p>Você conta o seu desejo e a gente entende de verdade o que o seu negócio precisa — sem compromisso e sem juridiquês.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-number" aria-hidden="true">2</span>
+            <h3>Proposta</h3>
+            <p>Escopo claro, prazo e investimento fechados antes de escrever a primeira linha de código. Sem surpresas depois.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-number" aria-hidden="true">3</span>
+            <h3>Construção</h3>
+            <p>Desenvolvemos com o Orchestrator — rápido e com qualidade. Você acompanha o progresso e participa das decisões.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-number" aria-hidden="true">4</span>
+            <h3>Entrega + suporte</h3>
+            <p>Projeto no ar, você treinado para usar — e a gente continua por perto para ajustes, dúvidas e melhorias.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 5.6 — FAQ (perguntas frequentes)
+         ============================================================ -->
+    <section class="section faq" id="faq">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">✦ Dúvidas frequentes</span>
+          <h2 class="section-title">Perguntas que <span class="gradient-text">sempre nos fazem</span></h2>
+          <p class="section-subtitle">Respostas diretas, sem rodeio — como todo o nosso atendimento.</p>
+        </header>
+
+        <div class="faq-list reveal">
+          <details class="faq-item">
+            <summary>Quanto custa um site ou sistema?</summary>
+            <p>Depende do escopo — cada projeto é orçado individualmente. O que garantimos: <strong>proposta fechada antes de começar</strong>, com prazo e valor definidos. Sem taxa surpresa no meio do caminho.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Quanto tempo leva para ficar pronto?</summary>
+            <p>Um site institucional leva <strong>poucas semanas</strong>; sistemas sob medida variam conforme a complexidade. Com o Orchestrator, nossa plataforma de orquestração de IA, entregamos <strong>muito mais rápido</strong> que o mercado tradicional — e você acompanha o progresso.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Já tenho um site ou sistema. Vocês assumem?</summary>
+            <p>Sim. Modernizamos o que você já usa: corrigimos falhas, melhoramos performance, atualizamos o visual e adicionamos funcionalidades novas — <strong>sem precisar começar do zero</strong>.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como funciona o suporte depois da entrega?</summary>
+            <p>Continuamos por perto. Você fala <strong>direto com a equipe pelo WhatsApp</strong> — sem robô, sem fila de ticket. Dúvidas, ajustes e melhorias são tratados com a mesma atenção do primeiro dia.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>O código e o sistema ficam comigo?</summary>
+            <p>Sim. O que construímos para você <strong>é seu</strong>: código, dados e acessos entregues e documentados. Nada fica refém da gente.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Vocês atendem empresas de outras cidades?</summary>
+            <p>Sim — atendemos <strong>todo o Brasil</strong>, 100% remoto, com a mesma proximidade. Reuniões por chamada, acompanhamento por WhatsApp e entregas combinadas por etapas.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SEÇÃO 6 — CONTATO
+         ============================================================ -->
+    <section class="section contact" id="contato">
+      <div class="contact-blob" aria-hidden="true"></div>
+      <span class="sparkle s3" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1 L13.6 10.4 L23 12 L13.6 13.6 L12 23 L10.4 13.6 L1 12 L10.4 10.4 Z"/></svg>
+      </span>
+
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="section-eyebrow">✦ Contato</span>
+          <h2 class="section-title">Vamos dar o <span class="gradient-text">primeiro passo</span>?</h2>
+          <p class="section-subtitle">
+            Faça seu pedido à nossa lâmpada. Conte um pouco sobre o seu projeto e
+            respondemos com atenção e sem compromisso.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <!-- Formulário -->
+          <form class="contact-form reveal" id="contact-form" novalidate
+                action="https://formsubmit.co/aladimsolucoes@gmail.com"
+                method="POST">
+            <!-- Configuração FormSubmit (oculto) -->
+            <input type="hidden" name="_subject" value="Novo pedido no site Aladim Soluções" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_autoresponse" value="Pedido recebido! A equipe da Aladim Soluções já está analisando a sua mensagem e em breve alguém de verdade entra em contato. Obrigado pela confiança." />
+            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="form-group">
+              <label for="nome">Seu nome</label>
+              <input type="text" id="nome" name="nome" placeholder="Como podemos te chamar?" autocomplete="name" required />
+              <small class="error-msg" id="error-nome">Por favor, informe seu nome.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Seu e-mail</label>
+              <input type="email" id="email" name="email" placeholder="voce@email.com" autocomplete="email" required />
+              <small class="error-msg" id="error-email">Por favor, informe um e-mail válido.</small>
+            </div>
+
+            <div class="form-group">
+              <label for="mensagem">Sua mensagem</label>
+              <textarea id="mensagem" name="mensagem" rows="5" placeholder="Conte o seu desejo: qual projeto ou ideia você quer realizar?" required></textarea>
+              <small class="error-msg" id="error-mensagem">Por favor, escreva sua mensagem.</small>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              <span class="btn-text">Realizar pedido</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+            </button>
+
+            <p class="form-success" id="form-success" role="status">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg>
+              Pedido recebido! Em breve alguém de verdade entra em contato para realizar o seu desejo.
+            </p>
+          </form>
+
+          <!-- Informações de contato -->
+          <aside class="contact-info reveal">
+            <div class="info-card">
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+                </span>
+                <div>
+                  <h3>E-mail</h3>
+                  <a href="mailto:aladimsolucoes@gmail.com">aladimsolucoes@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+                </span>
+                <div>
+                  <h3>WhatsApp — Tom Fick</h3>
+                  <a href="https://wa.me/5527988971866" target="_blank" rel="noopener">(27) 98897-1866</a>
+                  <p class="info-sub">Diretor Desenvolvedor</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+                </span>
+                <div>
+                  <h3>WhatsApp — Vallone</h3>
+                  <a href="https://wa.me/5527997821693" target="_blank" rel="noopener">(27) 99782-1693</a>
+                  <p class="info-sub">Diretor Desenvolvedor</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                </span>
+                <div>
+                  <h3>Horário de atendimento</h3>
+                  <p>Segunda a Sexta, das 08h às 18h</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </span>
+                <div>
+                  <h3>Atendimento humano</h3>
+                  <p>Você fala direto com a nossa equipe, sem robôs.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Cartão de promessa -->
+            <div class="promise-card">
+              <span class="promise-icon" aria-hidden="true">
+                <img src="assets/lampada-icon.png" alt="" width="30" height="30" />
+              </span>
+              <div>
+                <h3>Resposta rápida e atenciosa</h3>
+                <p>Retornamos o mais rápido possível, sempre com atenção e cuidado.</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <svg class="footer-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,50 C240,100 480,0 720,30 C960,60 1200,90 1440,40 L1440,100 L0,100 Z" fill="#0f2b46"></path>
+    </svg>
+
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo" aria-label="Aladim Soluções">
+          <span class="logo-mark" aria-hidden="true">
+            <!-- Lâmpada mágica no rodapé -->
+            <img src="assets/lampada-icon.png" alt="" width="30" height="30" />
+          </span>
+          <span class="logo-text">Aladim<span class="logo-accent">Soluções</span></span>
+        </a>
+        <p>
+          Como o gênio da lâmpada, realizamos seus desejos em tecnologia — com atendimento
+          próximo, humano e soluções pensadas para o seu negócio.
+        </p>
+        <div class="footer-social" aria-label="Redes sociais">
+          <a href="https://wa.me/5527988971866" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8Z"/></svg>
+          </a>
+          <a href="mailto:aladimsolucoes@gmail.com" aria-label="E-mail">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+          </a>
+          <a href="https://github.com/tomfickk-cpu" target="_blank" rel="noopener" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Links do rodapé">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#diferencial">Diferencial</a></li>
+          <li><a href="#tecnologia">Tecnologia</a></li>
+          <li><a href="#cases">O que construímos</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#processo">Como funciona</a></li>
+          <li><a href="#faq">Dúvidas</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-services">
+        <h4>Serviços</h4>
+        <ul>
+          <li>Criação de Sites</li>
+          <li>Softwares Personalizados</li>
+          <li>Upgrades &amp; Manutenção</li>
+          <li>Atendimento Personalizado</li>
+          <li>IA &amp; Automação</li>
+          <li>Chatbots &amp; Integrações</li>
+        </ul>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:aladimsolucoes@gmail.com">aladimsolucoes@gmail.com</a></li>
+          <li><a href="https://wa.me/5527988971866" target="_blank" rel="noopener">(27) 98897-1866 — Tom Fick — Diretor</a></li>
+          <li><a href="https://wa.me/5527997821693" target="_blank" rel="noopener">(27) 99782-1693 — Vallone — Diretor</a></li>
+          <li>Segunda a Sexta, 08h às 18h</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="year">2026</span> Aladim Soluções — Todos os direitos reservados.</p>
+        <p class="footer-note">Seus desejos, <span class="heart">♥</span> realizados em software.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp -->
+  <a class="wa-float" href="https://wa.me/5527988971866?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Aladim%20e%20quero%20realizar%20um%20desejo%20em%20tecnologia."
+     target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.297-.497.1-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <!-- Script principal (ES6+) -->
+  <script src="script.js" defer></script>
+</body>
+</html>
