@@ -21,6 +21,8 @@
 
 🎥 **[Vídeo completo em MP4](docs/site-aladim.mp4)** · 📸 [Todas as screenshots](docs/screens/)
 
+https://github.com/user-attachments/assets/2f23785e-a436-4d60-a48c-ab1b952bc39a
+
 ---
 
 ## 🧠 Powered by Orchestrator
