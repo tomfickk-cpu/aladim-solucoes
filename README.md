@@ -31,8 +31,8 @@ Este site não é só vitrine — ele **mostra a tecnologia real** por trás da 
 
 | Métrica | Valor |
 |---|---|
-| Agents de orquestração | **928** |
-| Testes automatizados | **1.349** |
+| Agents de orquestração | **966** |
+| Testes automatizados | **1.367** |
 | Operação | **24/7** |
 | Economia medida | **67×** |
 
