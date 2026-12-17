@@ -51,6 +51,10 @@
     .brief-form .actions { margin-top: 1.4rem; display: flex; flex-direction: column; gap: .8rem; align-items: center; }
     .brief-form .note { font-size: .8rem; color: #6b7b8c; text-align: center; }
     .disclaimer { max-width: 760px; margin: 0 auto 4rem; font-size: .8rem; color: #6b7b8c; text-align: center; padding: 0 1rem; }
+    .amostra { max-width: 760px; margin: 0 auto 2.5rem; text-align: center; }
+    .amostra figcaption { font-size: .85rem; color: #4a5b6c; margin-bottom: .8rem; font-weight: 600; }
+    .amostra img { width: 100%; border: 1px solid #e6ecf2; border-radius: 14px; box-shadow: 0 10px 30px rgba(15,43,70,.12); transition: transform .25s; }
+    .amostra img:hover { transform: scale(1.015); }
     @media (max-width: 640px) { .fgrid { grid-template-columns: 1fr; } .brief-form { padding: 1.2rem; } }
   </style>
 </head>
@@ -175,6 +179,13 @@
           </p>
         </div>
       </form>
+
+      <figure class="amostra">
+        <figcaption>Amostra real gerada pela IA — prancha A-101, planta baixa cotada com carimbo</figcaption>
+        <a href="prancha-a101.png" target="_blank" rel="noopener">
+          <img src="prancha-a101.png" alt="Prancha A-101: planta baixa cotada gerada pela IA da Aladim — clique para ampliar" loading="lazy" />
+        </a>
+      </figure>
 
       <p class="disclaimer">
         O pré-projeto gerado por IA é um estudo preliminar e não substitui projeto
