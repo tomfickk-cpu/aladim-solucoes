@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ============================================================
+       ALADIM SOLUÇÕES — Pré-Projeto de Engenharia com IA
+       Briefing → memorial → pacote BIM/IFC → handoff engenheiro
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pré-Projeto com IA — Aladim Soluções</title>
+
+  <meta name="description" content="Conte sua ideia em 12 perguntas e receba um pré-projeto gerado por IA: memorial descritivo, planta baixa, modelo BIM/IFC e pranchas — depois um engenheiro parceiro dimensiona e assina." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://aladimsolucoes.com.br/aladim/" />
+  <meta property="og:title" content="Pré-Projeto de Engenharia com IA — Aladim Soluções" />
+  <meta property="og:description" content="Briefing em 12 perguntas → memorial + planta baixa + BIM/IFC gerados por IA, com engenheiro assinando o executivo." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://aladimsolucoes.com.br/aladim/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="theme-color" content="#0f2b46" />
+
+  <link rel="icon" type="image/png" href="../favicon/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+
+  <style>
+    .brief-hero { padding: 140px 0 40px; text-align: center; }
+    .brief-hero .kicker { color: #d4a017; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; font-size: .8rem; }
+    .brief-hero h1 { font-family: 'Poppins', sans-serif; font-size: clamp(1.8rem, 4vw, 2.8rem); color: #0f2b46; margin: .4rem 0; }
+    .brief-hero p.sub { max-width: 640px; margin: 0 auto; color: #4a5b6c; }
+
+    .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; max-width: 900px; margin: 2.5rem auto 0; }
+    .step { background: #fff; border: 1px solid #e6ecf2; border-radius: 14px; padding: 1.1rem; text-align: left; box-shadow: 0 6px 18px rgba(15,43,70,.06); }
+    .step .n { display: inline-flex; width: 28px; height: 28px; align-items: center; justify-content: center; border-radius: 50%; background: #0f2b46; color: #fff; font-weight: 700; font-size: .85rem; margin-bottom: .5rem; }
+    .step h3 { font-size: .98rem; margin: 0 0 .3rem; color: #0f2b46; }
+    .step p { font-size: .85rem; color: #4a5b6c; margin: 0; }
+
+    .brief-form { max-width: 760px; margin: 3rem auto; background: #fff; border: 1px solid #e6ecf2; border-radius: 18px; padding: 2rem; box-shadow: 0 10px 30px rgba(15,43,70,.08); }
+    .brief-form h2 { font-family: 'Poppins', sans-serif; color: #0f2b46; margin-top: 0; }
+    .fgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .fgrid .full { grid-column: 1 / -1; }
+    .field label { display: block; font-size: .85rem; font-weight: 600; color: #0f2b46; margin-bottom: .3rem; }
+    .field label .req { color: #c0392b; }
+    .field input, .field select, .field textarea {
+      width: 100%; padding: .7rem .85rem; border: 1px solid #cfd8e3; border-radius: 10px;
+      font: inherit; color: #0f2b46; background: #fbfcfe; box-sizing: border-box;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid #d4a01755; border-color: #d4a017; }
+    .brief-form .actions { margin-top: 1.4rem; display: flex; flex-direction: column; gap: .8rem; align-items: center; }
+    .brief-form .note { font-size: .8rem; color: #6b7b8c; text-align: center; }
+    .disclaimer { max-width: 760px; margin: 0 auto 4rem; font-size: .8rem; color: #6b7b8c; text-align: center; padding: 0 1rem; }
+    @media (max-width: 640px) { .fgrid { grid-template-columns: 1fr; } .brief-form { padding: 1.2rem; } }
+  </style>
+</head>
+<body>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Navegação principal">
+      <a href="../#inicio" class="logo" aria-label="Aladim Soluções — voltar ao início">
+        <span class="logo-mark" aria-hidden="true">
+          <img src="../assets/lampada-icon.png" alt="" width="34" height="34" />
+        </span>
+        <span class="logo-text">Aladim<span class="logo-accent">Soluções</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="../#inicio" class="nav-link">Início</a></li>
+        <li><a href="../#servicos" class="nav-link">Serviços</a></li>
+        <li><a href="./" class="nav-link active">Pré-Projeto IA</a></li>
+        <li><a href="../#contato" class="nav-link btn nav-cta">Fale Conosco</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="brief-hero container">
+      <span class="kicker">Engenharia + Inteligência Artificial</span>
+      <h1>Seu pré-projeto começa com 12 perguntas</h1>
+      <p class="sub">
+        Responda o briefing e nossa IA gera o memorial descritivo, a planta baixa cotada,
+        o modelo BIM/IFC e as pranchas — em seguida um engenheiro parceiro dimensiona
+        a estrutura e assina a ART. Você acompanha tudo pelo WhatsApp.
+      </p>
+
+      <div class="steps" aria-label="Como funciona">
+        <div class="step"><span class="n">1</span><h3>Briefing</h3><p>Você conta o que quer: terreno, quartos, estilo, orçamento.</p></div>
+        <div class="step"><span class="n">2</span><h3>IA gera o pacote</h3><p>Memorial, planta baixa em DXF, modelo IFC/BIM e pranchas.</p></div>
+        <div class="step"><span class="n">3</span><h3>Você aprova</h3><p>Recebe imagens e memorial no WhatsApp antes de qualquer custo.</p></div>
+        <div class="step"><span class="n">4</span><h3>Engenheiro assina</h3><p>Parceiro CREA dimensiona a estrutura e emite a ART.</p></div>
+      </div>
+    </section>
+
+    <section class="container" aria-label="Formulário de briefing">
+      <form class="brief-form" id="brief-form">
+        <h2>Briefing do seu projeto</h2>
+        <div class="fgrid">
+          <div class="field full">
+            <label for="cliente">Seu nome <span class="req">*</span></label>
+            <input id="cliente" name="cliente" required placeholder="Ex.: Maria Silva" />
+          </div>
+          <div class="field">
+            <label for="tipologia">Tipo de projeto <span class="req">*</span></label>
+            <select id="tipologia" name="tipologia" required>
+              <option value="casa terrea">Casa térrea</option>
+              <option value="sobrado">Sobrado</option>
+              <option value="comercial">Comercial</option>
+              <option value="reforma">Reforma</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="terreno_m2">Área do terreno (m²) <span class="req">*</span></label>
+            <input id="terreno_m2" name="terreno_m2" required placeholder="Ex.: 250" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="area_construida_m2">Área construída desejada (m²)</label>
+            <input id="area_construida_m2" name="area_construida_m2" placeholder="Ex.: 120" inputmode="decimal" />
+          </div>
+          <div class="field">
+            <label for="pavimentos">Pavimentos <span class="req">*</span></label>
+            <input id="pavimentos" name="pavimentos" required placeholder="Ex.: 1" inputmode="numeric" />
+          </div>
+          <div class="field">
+            <label for="quartos">Quartos <span class="req">*</span></label>
+            <input id="quartos" name="quartos" required placeholder="Ex.: 3, sendo 1 suíte" />
+          </div>
+          <div class="field">
+            <label for="banheiros">Banheiros <span class="req">*</span></label>
+            <input id="banheiros" name="banheiros" required placeholder="Ex.: 2" inputmode="numeric" />
+          </div>
+          <div class="field">
+            <label for="ambientes">Outros ambientes</label>
+            <input id="ambientes" name="ambientes" placeholder="Garagem, área gourmet, escritório..." />
+          </div>
+          <div class="field">
+            <label for="cidade">Cidade/UF da obra <span class="req">*</span></label>
+            <input id="cidade" name="cidade" required placeholder="Ex.: Vitória/ES" />
+          </div>
+          <div class="field">
+            <label for="estilo">Estilo</label>
+            <select id="estilo" name="estilo">
+              <option value="">—</option>
+              <option value="moderno">Moderno</option>
+              <option value="classico">Clássico</option>
+              <option value="industrial">Industrial</option>
+              <option value="minimalista">Minimalista</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="orcamento">Orçamento estimado</label>
+            <select id="orcamento" name="orcamento">
+              <option value="">—</option>
+              <option value="ate 200 mil">Até R$ 200 mil</option>
+              <option value="200 a 400 mil">R$ 200–400 mil</option>
+              <option value="400 a 800 mil">R$ 400–800 mil</option>
+              <option value="acima de 800 mil">Acima de R$ 800 mil</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="observacoes">Observações</label>
+            <textarea id="observacoes" name="observacoes" rows="3" placeholder="Topografia, esquina, referências, prazo..."></textarea>
+          </div>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Enviar briefing pelo WhatsApp</button>
+          <p class="note">
+            O formulário abre o WhatsApp com seu briefing pronto — nossa assistente
+            registra o projeto na hora. Prefere falar com gente?
+            <a href="https://wa.me/5527988971866" target="_blank" rel="noopener">Chame o Tom</a>.
+          </p>
+        </div>
+      </form>
+
+      <p class="disclaimer">
+        O pré-projeto gerado por IA é um estudo preliminar e não substitui projeto
+        executivo. Obras exigem responsável técnico habilitado (ART/RRT) —
+        a etapa estrutural é dimensionada e assinada por engenheiro parceiro com CREA.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <svg class="footer-wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,50 C240,100 480,0 720,30 C960,60 1200,90 1440,40 L1440,100 L0,100 Z" fill="#0f2b46"></path>
+    </svg>
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="../#inicio" class="logo" aria-label="Aladim Soluções">
+          <span class="logo-mark" aria-hidden="true"><img src="../assets/lampada-icon.png" alt="" width="30" height="30" /></span>
+          <span class="logo-text">Aladim<span class="logo-accent">Soluções</span></span>
+        </a>
+        <p>Pré-projetos de engenharia com IA — briefing, memorial, planta baixa e BIM, com engenheiro parceiro assinando o executivo.</p>
+      </div>
+      <div class="footer-contact">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="mailto:aladimsolucoes@gmail.com">aladimsolucoes@gmail.com</a></li>
+          <li><a href="https://wa.me/5527988971866" target="_blank" rel="noopener">(27) 98897-1866 — Tom Fick</a></li>
+          <li><a href="https://wa.me/5527997821693" target="_blank" rel="noopener">(27) 99782-1693 — Vallone</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Monta o briefing no formato one-shot que o bot Aladim entende:
+    // "quero um projeto | cliente: X | terreno_m2: 250 | ..."
+    document.getElementById('brief-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var CAMPOS = ['cliente','tipologia','terreno_m2','area_construida_m2','pavimentos',
+                    'quartos','banheiros','ambientes','cidade','estilo','orcamento','observacoes'];
+      var partes = ['quero um projeto'];
+      CAMPOS.forEach(function (c) {
+        var el = document.getElementById(c);
+        var v = (el.value || '').trim();
+        if (v) partes.push(c + ': ' + v.replace(/[|\n]/g, ' '));
+      });
+      var msg = partes.join(' | ');
+      window.open('https://wa.me/5527997077454?text=' + encodeURIComponent(msg), '_blank');
+    });
+
+    // menu mobile
+    var t = document.getElementById('nav-toggle'), m = document.getElementById('nav-menu');
+    if (t && m) t.addEventListener('click', function () {
+      var open = m.classList.toggle('open');
+      t.setAttribute('aria-expanded', open);
+    });
+  </script>
+</body>
+</html>
