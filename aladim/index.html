@@ -180,6 +180,25 @@
         </div>
       </form>
 
+      <form class="brief-form" id="status-form" style="margin-top:2rem">
+        <h2>Já tenho um projeto — consultar andamento</h2>
+        <div class="fgrid">
+          <div class="ffull">
+            <label for="projeto_id">Número do projeto</label>
+            <input id="projeto_id" name="projeto_id" type="text"
+                   placeholder="aladim-20261217-8de2bd"
+                   pattern="aladim-\d{8}-[0-9a-f]{6}" />
+          </div>
+        </div>
+        <div class="actions">
+          <button type="submit" class="btn btn-primary">Ver status no WhatsApp</button>
+          <p class="note">
+            Abre o WhatsApp perguntando o andamento — a assistente responde
+            na hora (memorial, engenharia, proposta, handoff).
+          </p>
+        </div>
+      </form>
+
       <figure class="amostra">
         <figcaption>Amostra real gerada pela IA — prancha A-101, planta baixa cotada com carimbo</figcaption>
         <a href="prancha-a101.png" target="_blank" rel="noopener">
@@ -233,6 +252,19 @@
       });
       var msg = partes.join(' | ');
       window.open('https://wa.me/5527997077454?text=' + encodeURIComponent(msg), '_blank');
+    });
+
+    // Consulta de status: "status aladim-XXXX" — o bot responde o
+    // andamento do projeto citado (independe do último projeto criado).
+    document.getElementById('status-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var pid = (document.getElementById('projeto_id').value || '').trim().toLowerCase();
+      if (!/^aladim-\d{8}-[0-9a-f]{6}$/.test(pid)) {
+        document.getElementById('projeto_id').focus();
+        return;
+      }
+      window.open('https://wa.me/5527997077454?text=' +
+                  encodeURIComponent('status ' + pid), '_blank');
     });
 
     // menu mobile
